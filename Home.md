@@ -9,6 +9,10 @@
 - 如果不是，截一张png格式的长得差不多的图替换掉target.png就行
 
 ## 如何使用
-- 在这里下载最新的版本
+- 在[这里](https://github.com/idkwhodatis/NobodyAutoRestaurant/releases/tag/1.0)下载最新的版本
 - 解压
 - 运行NobodyAutoRestaurant.exe
+
+## 等我闲着没事的时候可能会加的功能
+- 多分辨率支持
+- 图形界面
