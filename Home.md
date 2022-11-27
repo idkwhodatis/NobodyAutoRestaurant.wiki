@@ -3,12 +3,12 @@
 
 [English](https://github.com/idkwhodatis/NobodyAutoRestaurant)/中文
 
-## Notice
-- This script only supports single resolution for now, resolution here stands for monitor resolution instead of game resolution
-- If you are using 2K monitor(2560*1440) then the stock target.png should work for you
-- If you are using monitors with different resolution, please replace target.png with a png format screenshot similar to the stock one
+## 注意
+- 目前本脚本支持单一分辨率，这里的分辨率指的是显示器分辨率而非游戏分辨率
+- 如果你在用2K(2560*1440)的显示器，自带的target.png应该没啥问题
+- 如果不是，截一张png格式的长得差不多的图替换掉target.png就行
 
-## Usage
-- Download newest release
-- Unzip
-- execute NobodyAutoRestaurant.exe
+## 如何使用
+- 在这里下载最新的版本
+- 解压
+- 运行NobodyAutoRestaurant.exe
